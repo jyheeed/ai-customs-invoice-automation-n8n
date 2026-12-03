@@ -1,0 +1,8 @@
+pandas
+requests
+beautifulsoup4
+rapidfuzz
+pymupdf
+pdfplumber
+openai
+python-dotenv

@@ -1,0 +1,19 @@
+# Donnees metier et factures
+/Suppliers invoices/
+/Data_Base_SOREPCO.xlsx
+/Data_Base_SOREPCO - NGP Classification.csv
+
+# Exports contenant des identifiants et details internes
+/n8n_code.json
+/Rapport_stage/
+
+# Environnements Python et fichiers generes localement
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Fichiers systeme
+Thumbs.db
+.DS_Store
